@@ -49,3 +49,9 @@ python3 tests/validate_catalog.py
 ## Guias rápidos em PDF
 
 Use o [Padrão Visual da Biblioteca de Skills](docs/guias-visuais/README.md) para gerar, validar e publicar o relatório de uso de cada Skill. O padrão define a composição, as regras de acessibilidade, os arquivos reutilizáveis e o limite de páginas.
+
+## Evidências e dependências de interface
+
+No catálogo, `existing_interface_icon` é obrigatório para entradas `native_status = installed_verified` e para interfaces que referenciem `assets/icon.svg` em `agents/openai.yaml`. Se o campo estiver presente, seu destino deve existir mesmo em candidatas. Uma candidata não instalada, sem essa dependência, pode omiti-lo. Essa conferência documental não comprova o estado da instalação remota. O validador lê o YAML com PyYAML, declarado em `docs/guias-visuais/requirements.txt`.
+
+Registre evidências reproduzíveis com comandos relativos e fixtures sanitizadas quando houver ensaio local. Preserve o histórico dos resultados e diferencie laboratório, oficialização, instalação e produção. Para PDFs, use o manifesto de validação do pipeline e confira o hash após recuperar o arquivo publicado.

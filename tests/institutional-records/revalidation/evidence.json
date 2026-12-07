@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-07",
+  "baseline_commit": "21f41f7388516fddfd320b3cd1fb8305d181a704",
+  "verapdf_version": "1.30.4",
+  "profile": "ua1",
+  "generated_guides": [
+    {
+      "schema_version": 1,
+      "skill_id": "agentic-workflow-governance",
+      "pdf": "agentic-workflow-governance-guia.pdf",
+      "pdf_sha256": "3c4f1d0324de1313cc9c13450f3a94fa18413a74e339e0847304948076bd736c",
+      "config_sha256": "4acbfcdb4fc490712cd266a11efec0dd290319cfd5cf7f11234357cd58ee08f8",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "agentic-workflow-governance-guia.verapdf.xml",
+      "verapdf_report_sha256": "57f20719fa758a07521fa3e071228e3d50122e24b76601a23ecee91bb42aea79",
+      "visual_pixels_144dpi_unchanged": true,
+      "text_and_links_unchanged": true,
+      "pages": 1,
+      "passed_rules": "106"
+    },
+    {
+      "schema_version": 1,
+      "skill_id": "delegation-context-skill",
+      "pdf": "delegation-context-skill-guia.pdf",
+      "pdf_sha256": "ccb196133a7464d21454aba3207c78cc9e85a25a765bc8225e5022308fa08671",
+      "config_sha256": "0d866615fc9f76a57d4c9ed8d5d976436e27edb5b90861fc2f45d88307c95e2b",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "delegation-context-skill-guia.verapdf.xml",
+      "verapdf_report_sha256": "ade2a103006966a7b010ac7e90857e3b6a6b8ecc50fa9ff3c7743ef552a6522a",
+      "visual_pixels_144dpi_unchanged": true,
+      "text_and_links_unchanged": true,
+      "pages": 1,
+      "passed_rules": "106"
+    },
+    {
+      "schema_version": 1,
+      "skill_id": "institutional-records",
+      "pdf": "institutional-records-guia-piloto.pdf",
+      "pdf_sha256": "ffa70e211a7d7dd746be54abd0a4adcda741d599d41c2f947a06ee10bbdc7e25",
+      "config_sha256": "a5f3645735fa75805a5d3b47447d54c8e1e4527a81b1eeed5c29d2551594187c",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "institutional-records-guia-piloto.verapdf.xml",
+      "verapdf_report_sha256": "0ab26a20b9f7329e2a542dd0b4a5cef58206e7a4f3893e67161859cf39b5d560",
+      "visual_pixels_144dpi_unchanged": true,
+      "text_and_links_unchanged": true,
+      "pages": 1,
+      "passed_rules": "106"
+    },
+    {
+      "schema_version": 1,
+      "skill_id": "nivel-de-criticidade",
+      "pdf": "nivel-de-criticidade-guia.pdf",
+      "pdf_sha256": "8708ef453671696bf0263788fd6725e7ad80800e85b5af0dacdd9bc2930e4ed4",
+      "config_sha256": "db89965dc70c360a46de61463556d735945f35bce49bf4d436f25e7f4f66a9b7",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "nivel-de-criticidade-guia.verapdf.xml",
+      "verapdf_report_sha256": "14d994db0c2331d7662924b881986462f1f60b69d71fc39daa3526d57e89b8dc",
+      "visual_pixels_144dpi_unchanged": true,
+      "text_and_links_unchanged": true,
+      "pages": 1,
+      "passed_rules": "106"
+    }
+  ],
+  "drive_pdf": {
+    "url": "https://drive.google.com/file/d/17lscRepuihUOMhBT2daXrmi0lTUMLUUF/view",
+    "bytes": 77085,
+    "sha256": "914b9aaebfb622131841b5f8faf4eab1673f75f4b1d502eb06c19802490351f8",
+    "xml": "drive-ua1.xml",
+    "xml_sha256": "9e4d4fd04310b671b2408bce4cb509223f986a1d84db998f486d907f375c0bae",
+    "isCompliant": true,
+    "passed_rules": "106",
+    "pixels_144dpi_equal_regenerated": true
+  },
+  "limits": [
+    "Validação automatizada; não constitui certificação formal ou teste com leitor de tela.",
+    "Comparação gráfica automatizada de todas as páginas a 144 dpi; nenhuma mudança visual autorizada."
+  ]
+}

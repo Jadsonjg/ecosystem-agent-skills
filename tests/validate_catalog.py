@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 import re
+import yaml
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,14 +26,24 @@ for skill in catalog["skills"]:
             raise SystemExit(f"Missing {key}: {skill[key]}")
 
 
+    # O legado só é obrigatório se a instalação verificada ou a interface o exige.
+    assets = spec.parent / "assets"
+    interface_path = spec.parent / "agents/openai.yaml"
+    interface = (yaml.safe_load(interface_path.read_text(encoding="utf-8")) or {}).get("interface", {}) if interface_path.is_file() else {}
+    needs_legacy = (skill.get("native_status") == "installed_verified"
+                    or any(interface.get(key) == "assets/icon.svg" for key in ("icon_small", "icon_large")))
     identity = skill.get("visual_identity")
+    if needs_legacy and (not identity or not identity.get("existing_interface_icon")):
+        raise SystemExit(f"Missing required existing interface icon: {name}")
     if identity:
-        assets = spec.parent / "assets"
         if "existing_interface_icon" in identity and (ROOT / identity["existing_interface_icon"] != assets / "icon.svg" or not (assets / "icon.svg").is_file()):
             raise SystemExit(f"Invalid existing interface icon: {name}")
         config = ROOT / identity["visual_guide_config"]
         if config != ROOT / "docs/guias-visuais/conteudo" / f"{name}.json" or not config.is_file():
             raise SystemExit(f"Invalid guide configuration: {name}")
+        guide_data = json.loads(config.read_text(encoding="utf-8"))
+        if guide_data.get("skill_id") != name or guide_data.get("nome") != skill["display_name"] or guide_data.get("versao") != skill["version"]:
+            raise SystemExit(f"Guide identity does not match catalog: {name}")
         if identity["icon_status"] == "pilot":
             color = json.loads(config.read_text(encoding="utf-8"))["cor_institucional"]
             variants = {"icon": color, "icon_negative": "#FFFFFF", "icon_monochrome": "#242424"}

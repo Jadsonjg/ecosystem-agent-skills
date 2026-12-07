@@ -42,10 +42,10 @@ Na convenção institucional, use apenas os estados aprovados e a mesma revisão
 
 A mesma instrução pode ser incorporada à inicialização de agentes, instruções de projetos aderentes ou personalização autorizada. Forneça acesso ao catálogo por meio disponível na superfície. Nenhum desses mecanismos garante a renderização. Metadados nativos de interface são independentes do corpo da resposta.
 
-## Teste integral
+## Estado do primeiro ensaio real
 
-**PENDENTE DE TESTE REAL — AGUARDANDO FUTURA DEMANDA DO OPERADOR.** O primeiro teste integral começa quando uma nova Skill real for solicitada e autorizada. Valide sua portabilidade e conclua o fluxo normal de criação e publicação. Para propagação conversacional, teste uma conversa independente que receba a convenção pela configuração e pergunte sobre a Skill sem fornecer arquivo ou URL. Registre separadamente identificação, localização, download, exibição observada e integridade do arquivo.
+**PRIMEIRO ENSAIO DE CRIAÇÃO REALIZADO EM CANDIDATA/LABORATÓRIO.** A candidata `institutional-records` 0.1.0 percorreu especificação, exportação, catálogo, identidade, documentação, guia e validações no [commit de referência](https://github.com/Jadsonjg/ecosystem-agent-skills/commit/21f41f7388516fddfd320b3cd1fb8305d181a704). A revisão independente e as correções estão registradas em [ajustes pós-revisão](../tests/institutional-records/ajustes-pos-revisao.md).
 
-## Primeiro ensaio real de criação
+Este ensaio não equivale à oficialização da candidata ou do seu ícone, à instalação nativa, à distribuição conversacional comprovada ou à operação em produção. Estes estados permanecem pendentes. A confirmação do alcance pela Coordenação também permanece pendente; não se presume aceite de implantação.
 
-A candidata `institutional-records` 0.1.0 exercitou o fluxo de nova Skill no branch `candidate-institutional-records-0.1.0`. O pipeline existente gerou seu SVG negativo, monocromático, PNG transparente, hashes, documentação e guia etiquetado. A evidência está em `tests/institutional-records/0.1.0.md`. A candidata e seu ícone seguem em avaliação. O aceite institucional de ponta a ponta depende da revisão e da implantação das dependências indicadas nesse relatório.
+A evidência está em [relatório da candidata](../tests/institutional-records/0.1.0.md). O ensaio documental reproduzível usa reserva simulada/preconfirmada e execução serial; não comprova exclusividade concorrente. Para propagação conversacional, teste uma conversa independente que receba a convenção pela configuração e pergunte sobre a Skill sem fornecer arquivo ou URL. Registre separadamente identificação, localização, download, exibição observada e integridade do arquivo.

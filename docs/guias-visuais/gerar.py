@@ -6,7 +6,6 @@ from io import BytesIO
 import json
 import os
 from pathlib import Path
-from urllib.parse import urlparse
 from xml.etree import ElementTree
 
 from pypdf import PdfReader, PdfWriter
@@ -25,6 +24,7 @@ from reportlab.platypus import Paragraph
 
 from cores import MINT, PAPER, WHITE, institutional_color
 from metadados import write_xmp
+from referencias import validate_skill_reference
 
 W, H = A4
 M = 42
@@ -193,7 +193,7 @@ CATALOG_PATH = REPOSITORY / "skills.json"
 
 def institutional_icon(g, data, include_pilot):
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-    skill_id = urlparse(data["github"]).path.rsplit("/", 1)[-1]
+    skill_id = data["skill_id"]
     identity = next((skill.get("visual_identity", {}) for skill in catalog["skills"]
                      if skill["name"] == skill_id), {})
     states = {"approved", "pilot"} if include_pilot else {"approved"}
@@ -356,13 +356,7 @@ def finish(g, data, top):
 
 
 def render(data, path, include_pilot_icon=False):
-    url = urlparse(data["github"])
-    ref = data.get("source_ref", "main")
-    if (not isinstance(ref, str) or not ref or "/" in ref or ref in {".", ".."}
-            or url.scheme != "https" or url.netloc != "github.com"
-            or not url.path.startswith(f"/Jadsonjg/ecosystem-agent-skills/tree/{ref}/skills/")
-            or len(url.path.strip("/").split("/")) != 6 or url.query or url.fragment):
-        raise ValueError("Use o link verificado da pasta da Skill no monorepo.")
+    validate_skill_reference(data)
     if len(data["cards"]) != 3 or not 1 <= len(data["quando_nao_usar"]) <= 3:
         raise ValueError("São obrigatórios três cards e de um a três exemplos de quando não usar.")
     g = Guide(data["nome"], institutional_color(data))

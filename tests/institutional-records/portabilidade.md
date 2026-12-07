@@ -65,3 +65,7 @@ Documento e catálogo foram reabertos pelas duas execuções Python, incluindo o
 A portabilidade demonstrada é a execução documental da candidata por Codex/Python com fontes Markdown/JSON locais: leitura, identidade, persistência de minuta, atualização do catálogo, releitura e reutilização sequencial da mesma intenção.
 
 A reserva foi **simulada e preconfirmada**, recebida como dado de teste; sua exclusividade não foi produzida ou testada. A repetição observada é sequencial. A comparação de revisão antes da escrita não equivale a CAS atômico; o laboratório usa um único escritor controlado e não comprova segurança com escritores concorrentes. Não foram ensaiados concorrência, timeout, recuperação de falhas parciais, aprovação humana, promoção de vigência, instalação nativa ou habilitação de produção.
+
+## Reprodução após a revisão independente — 07/12/2026
+
+Os scripts sanitizados e o gerador integral das fixtures iniciais agora estão em [portability-lab](portability-lab/README.md). Use os comandos relativos dessa documentação para um novo ensaio em pasta vazia. Os caminhos absolutos das seções anteriores descrevem a execução histórica; não são pré-requisito para reprodução. As evidências originais foram preservadas. O novo ensaio serial não amplia as garantias do teste original.

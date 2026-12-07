@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — Ajustes após revisão independente
+
+- Gerador e validador passam a conferir o vínculo exato entre identificador do guia e pasta de referência; testes negativos impedem links para outra Skill na mesma revisão.
+- Catálogo preserva a exigência do asset legado quando a instalação verificada ou a interface declarada depende dele.
+- Estado do primeiro ensaio atualizado, laboratório reproduzível versionado e manifestos com hashes do PDF/configuração/XML.
+- Correção técnica no branch candidato; padrão visual v1.2.0, versões funcionais e estados de aprovação preservados.
+
 ## 2026-12-06 — Candidata Registros Institucionais 0.1.0
 
 - Criação autorizada pelo Operador após avaliação de viabilidade. Pacote canônico, exportação portável, interface proposta de reserva, helper de identificação e evidências proporcionais.

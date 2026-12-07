@@ -96,3 +96,11 @@ O [relatório comparativo da v1.2.0](IMPLEMENTACAO-1.2.0.md) registra o diagnós
 ## Guias de Skills candidatas
 
 Em desenvolvimento, o JSON pode declarar `source_ref` com um branch simples ou SHA e fornecer `github` apontando à pasta dessa mesma referência. O padrão continua sendo `main`. Referência divergente, domínio externo e caminhos fora da pasta de Skills são recusados. Assim o guia candidato pode oferecer um link funcional antes da integração à fonte oficial. O guia deve identificar o estado candidato no texto introdutório.
+
+## Integridade da referência e rastreabilidade da validação
+
+Cada JSON declara `skill_id`, correspondente ao nome canônico no catálogo. O gerador e o validador conferem o destino exato `skills/<skill_id>` na referência declarada; não basta apontar a alguma pasta do monorepo. O validador do catálogo também confere identificador, nome de apresentação e versão do guia.
+
+`python scripts/identidade.py prepare <identificador> --output <pasta>` registra `.validation.json` ao lado do PDF, com SHA-256 do PDF e da configuração, resultado interno e, quando disponível, hash do XML do veraPDF. A ausência do verificador fica explícita; não equivale a aprovação externa. Consuma a evidência apenas se seus hashes corresponderem aos arquivos atuais. Na publicação, recupere o PDF do destino e registre também seu SHA-256 e localização. Se o arquivo recuperado diferir do validado, revalide o binário recuperado antes de atribuir-lhe o resultado.
+
+Essa melhoria é uma correção de integridade e rastreabilidade do padrão v1.2.0; não altera sua identidade visual ou versões funcionais.

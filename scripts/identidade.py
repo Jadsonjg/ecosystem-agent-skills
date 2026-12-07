@@ -198,6 +198,10 @@ def prepare_guides(selected, output):
         flags = ["--icone-piloto"] if preview else []
         subprocess.run([sys.executable, str(generator / "gerar.py"), str(config), str(pdf), *flags], check=True)
         subprocess.run([sys.executable, str(generator / "validar.py"), str(config), str(pdf)], check=True)
+        evidence = {"schema_version": 1, "skill_id": skill["name"], "pdf": pdf.name,
+                    "pdf_sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(),
+                    "config_sha256": hashlib.sha256(config.read_bytes()).hexdigest(),
+                    "internal_validation": "passed", "verapdf_ua1": "unavailable"}
         if verifier:
             report = subprocess.run([verifier, "--flavour", "ua1", "--format", "xml", str(pdf)],
                                     capture_output=True)
@@ -206,8 +210,12 @@ def prepare_guides(selected, output):
             results = list(ET.fromstring(report.stdout).iter("validationReport"))
             if len(results) != 1 or results[0].get("isCompliant") != "true":
                 raise ValueError(f"veraPDF não confirmou PDF/UA-1: {pdf.name}")
+            evidence.update({"verapdf_ua1": "passed", "verapdf_report": pdf.with_suffix(".verapdf.xml").name,
+                             "verapdf_report_sha256": hashlib.sha256(report.stdout).hexdigest()})
         else:
             print(f"PDF/UA-1 externo pendente (veraPDF indisponível): {pdf.name}")
+        pdf.with_suffix(".validation.json").write_text(
+            json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main():

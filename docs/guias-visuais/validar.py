@@ -9,6 +9,7 @@ from pypdf.generic import ArrayObject, ContentStream, NumberObject
 
 from cores import WHITE, contrast, institutional_color
 from metadados import validate_xmp
+from referencias import validate_skill_reference
 
 
 def check(condition, reason):
@@ -17,6 +18,7 @@ def check(condition, reason):
 
 
 def validate(path, data):
+    validate_skill_reference(data)
     accent = institutional_color(data)
     expected_rgb = tuple(bytes.fromhex(accent[1:]))
     reader = PdfReader(path)

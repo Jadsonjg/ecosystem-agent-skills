@@ -1,0 +1,46 @@
+$ python -m unittest discover -s tests -p test_*.py -v
+4 identidade(s) verificadas, 0 arquivo(s) atualizado(s).
+4 identidade(s) verificadas, 0 arquivo(s) atualizado(s).
+4 identidade(s) verificadas, 0 arquivo(s) atualizado(s).
+test_approved_icon_only_changes_icon_rectangle (test_icone_pdf.IconPdfTests.test_approved_icon_only_changes_icon_rectangle) ... ok
+test_approved_master_cannot_change_silently (test_identidade.IdentityTests.test_approved_master_cannot_change_silently) ... ok
+test_build_is_idempotent_and_preserves_manual_readme (test_identidade.IdentityTests.test_build_is_idempotent_and_preserves_manual_readme) ... ok
+test_check_rejects_broken_reference_and_corrupt_png (test_identidade.IdentityTests.test_check_rejects_broken_reference_and_corrupt_png) ... ok
+test_distribution_is_pinned_and_pilot_is_opt_in (test_identidade.IdentityTests.test_distribution_is_pinned_and_pilot_is_opt_in) ... ok
+test_missing_master_and_external_svg_are_rejected (test_identidade.IdentityTests.test_missing_master_and_external_svg_are_rejected) ... ok
+test_candidate_reference_is_explicit_and_must_match (test_institutional_records.InstitutionalRecordsTests.test_candidate_reference_is_explicit_and_must_match) ... ok
+test_cli_has_no_persistence_side_effect (test_institutional_records.InstitutionalRecordsTests.test_cli_has_no_persistence_side_effect) ... ok
+test_portable_export_matches_canonical_body (test_institutional_records.InstitutionalRecordsTests.test_portable_export_matches_canonical_body) ... ok
+test_rejects_invalid_input (test_institutional_records.InstitutionalRecordsTests.test_rejects_invalid_input) ... ok
+test_sequences_and_versions_remain_independent (test_institutional_records.InstitutionalRecordsTests.test_sequences_and_versions_remain_independent) ... ok
+test_config_identity_cannot_point_to_another_catalog_entry (test_review_regressions.ReviewRegressions.test_config_identity_cannot_point_to_another_catalog_entry) ... ok
+test_declared_interface_dependency_requires_legacy_reference (test_review_regressions.ReviewRegressions.test_declared_interface_dependency_requires_legacy_reference) ... ok
+test_generator_and_validator_reject_another_skill_at_same_ref (test_review_regressions.ReviewRegressions.test_generator_and_validator_reject_another_skill_at_same_ref) ... ok
+test_installed_verified_entry_requires_legacy_reference (test_review_regressions.ReviewRegressions.test_installed_verified_entry_requires_legacy_reference) ... ok
+test_uninstalled_candidate_without_legacy_remains_valid (test_review_regressions.ReviewRegressions.test_uninstalled_candidate_without_legacy_remains_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.994s
+
+OK
+
+exit_code=0
+
+$ python tests/validate_catalog.py
+Catalog and compatibility checks passed for 4 skills.
+
+exit_code=0
+
+$ python docs/guias-visuais/test_metadados.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.137s
+
+OK
+
+exit_code=0
+
+$ python scripts/identidade.py check
+4 identidade(s) verificadas, 0 arquivo(s) atualizado(s).
+
+exit_code=0

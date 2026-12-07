@@ -1,3 +1,4 @@
 reportlab==4.4.9
 pypdf==6.21.4
 PyMuPDF==1.26.6
+PyYAML==6.0.3
