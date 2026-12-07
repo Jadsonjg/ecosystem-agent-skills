@@ -45,3 +45,7 @@ A mesma instrução pode ser incorporada à inicialização de agentes, instruç
 ## Teste integral
 
 **PENDENTE DE TESTE REAL — AGUARDANDO FUTURA DEMANDA DO OPERADOR.** O primeiro teste integral começa quando uma nova Skill real for solicitada e autorizada. Valide sua portabilidade e conclua o fluxo normal de criação e publicação. Para propagação conversacional, teste uma conversa independente que receba a convenção pela configuração e pergunte sobre a Skill sem fornecer arquivo ou URL. Registre separadamente identificação, localização, download, exibição observada e integridade do arquivo.
+
+## Primeiro ensaio real de criação
+
+A candidata `institutional-records` 0.1.0 exercitou o fluxo de nova Skill no branch `candidate-institutional-records-0.1.0`. O pipeline existente gerou seu SVG negativo, monocromático, PNG transparente, hashes, documentação e guia etiquetado. A evidência está em `tests/institutional-records/0.1.0.md`. A candidata e seu ícone seguem em avaliação. O aceite institucional de ponta a ponta depende da revisão e da implantação das dependências indicadas nesse relatório.

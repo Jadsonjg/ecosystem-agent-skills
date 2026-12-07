@@ -1,0 +1,8 @@
+interface:
+  display_name: "Registros Institucionais"
+  short_description: "Identificação e emissão documental com fontes e reserva verificadas"
+  default_prompt: "Use $institutional-records para preparar ou atualizar este registro institucional, conferindo as fontes, a habilitação e a reserva antes da emissão."
+  icon_small: "./assets/identity/icone.svg"
+  icon_large: "./assets/identity/icone.png"
+policy:
+  allow_implicit_invocation: true

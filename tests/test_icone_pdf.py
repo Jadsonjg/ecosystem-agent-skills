@@ -39,7 +39,7 @@ class IconPdfTests(unittest.TestCase):
                     data = json.loads(config.read_text())
                     with patch.object(gerar, "CATALOG_PATH", no_icons):
                         render(data, before)
-                    render(data, after)
+                    render(data, after, include_pilot_icon=True)
                     validate(after, data)
                     a, b = map(PdfReader, (before, after))
                     self.assertEqual(a.root_object["/Metadata"].get_data(), b.root_object["/Metadata"].get_data())

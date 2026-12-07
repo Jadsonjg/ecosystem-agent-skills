@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-06 — Candidata Registros Institucionais 0.1.0
+
+- Criação autorizada pelo Operador após avaliação de viabilidade. Pacote canônico, exportação portável, interface proposta de reserva, helper de identificação e evidências proporcionais.
+- Identidade visual proposta em tom castanho #55351F, com documento e ligação de versões. SVG mestre, variantes e PNG gerados pelo pipeline v1.2.0. Ícone em estado piloto, candidata sem instalação nativa.
+- Fluxo completo de preparação exercitado com uma quarta Skill real em branch candidato. Oficialização, emissão em produção e integração com o mecanismo de reserva dependem de avaliação e implantação posteriores.
+- Compatibilidade mantida com as três Skills existentes. Gerador passa a aceitar uma referência explícita de candidato e o catálogo admite ausência de asset legado quando não existe instalação prévia.
+
+
 ## 2026-11-12 — Oficialização da identidade iconográfica
 
 - Aprovação do Operador para as três identidades e para o pipeline do piloto `3636f0fb3428ddfa744b2d656116a8b44d2587b8`.

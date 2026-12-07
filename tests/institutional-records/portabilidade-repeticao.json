@@ -1,0 +1,42 @@
+{
+  "result": "PASS",
+  "mode": "repetição em novo processo Python",
+  "key": "lab-rel-1",
+  "intent": "relatório de encerramento da oficina",
+  "before": {
+    "document": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+    "catalog": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a"
+  },
+  "after": {
+    "document": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+    "catalog": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a"
+  },
+  "documents": 1,
+  "catalog_records": 1,
+  "events": [
+    {
+      "stage": "identification",
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/1752518d6325/institutional-records-work/skills/institutional-records/scripts/identificacao.py ABC EXTDOC REL 1 v0.1 'Relatório de encerramento da oficina'",
+      "exit_code": 0,
+      "stdout": "ABC-EXTDOC-REL-001 v0.1 — Relatório de encerramento da oficina",
+      "script_sha256": "72b576774b04bda4c3324d769a25f38b78f55a20b0e322f7489fe0d8eede779f"
+    },
+    {
+      "stage": "same_intent_reused",
+      "key": "lab-rel-1",
+      "id": "ABC-EXTDOC-REL-001",
+      "path": "docs/ABC-EXTDOC-REL-001_v0.1.md",
+      "catalog_revision": 2
+    },
+    {
+      "stage": "readback_verified",
+      "document_sha256": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+      "catalog_sha256": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a",
+      "records": 1,
+      "documents": 1,
+      "version": "v0.1",
+      "state": "minuta",
+      "vigente": null
+    }
+  ]
+}

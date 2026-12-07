@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-12",
+  "updated_at": "2026-12-06",
   "source_of_truth": "https://github.com/Jadsonjg/ecosystem-agent-skills",
   "manager": "Gestor de Skills — este chat, por atribuição explícita do usuário",
   "drive_required": false,
@@ -68,6 +68,26 @@
         "icon_monochrome": "skills/nivel-de-criticidade/assets/identity/icone-monocromatico.svg",
         "asset_sha256": "a9235814bd8df1b3eed9c6c1552b50f84a81e9644d4b0defa3a272f54997ca76",
         "svg_sha256": "ef140eaaebadf964edb7c43548a22be0e1f1bd83e580a3d33202f96fc22bff2b"
+      }
+    },
+    {
+      "name": "institutional-records",
+      "display_name": "Registros Institucionais",
+      "version": "0.1.0",
+      "status": "candidate",
+      "native_spec": "skills/institutional-records/SKILL.md",
+      "compatibility_export": "skills/institutional-records/prompt-mestre.md",
+      "validation_report": "tests/institutional-records/0.1.0.md",
+      "native_status": "not_installed",
+      "visual_identity": {
+        "icon_status": "pilot",
+        "icon": "skills/institutional-records/assets/identity/icone.svg",
+        "icon_png": "skills/institutional-records/assets/identity/icone.png",
+        "visual_guide_config": "docs/guias-visuais/conteudo/institutional-records.json",
+        "icon_negative": "skills/institutional-records/assets/identity/icone-negativo.svg",
+        "icon_monochrome": "skills/institutional-records/assets/identity/icone-monocromatico.svg",
+        "asset_sha256": "c257f85621786f6feccb785a987363f15cb04d5a3dd58888efeeed7b7713c0c2",
+        "svg_sha256": "b7245daeb5e4becd095fd1d81c0f0a696faaf73a9fd91b8583005ccbb47f429c"
       }
     }
   ]

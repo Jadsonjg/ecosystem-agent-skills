@@ -1,0 +1,92 @@
+{
+  "runtime": {
+    "implementation": "CPython",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "executor": "Codex/Python"
+  },
+  "operation": "ensaio documental local, sem serviços externos",
+  "events": [
+    {
+      "stage": "fixtures_created",
+      "files": [
+        "ECOSYSTEM.md",
+        "PROJECT.md",
+        "dicionario.md",
+        "protocolo.md",
+        "catalogo.json"
+      ],
+      "sources_sha256": {
+        "ECOSYSTEM.md": "c8fd360f09cacb125a48a43a22078dff724c24663170554547c7228796a79ca8",
+        "PROJECT.md": "6c69c192c21a9b5bd53caee9bbc12dcc38c8ac5c5c3b20079b1d4cb4964fc84e",
+        "dicionario.md": "9cac5b8e8fbb4d823b95db6a7e3e9ee1a0187c306d9b2e67b477f572fe445e7e",
+        "protocolo.md": "71becbe9c564cab0f803b82962f54af0c0b779b5551b54c92e6ed223bb6d73b3",
+        "catalogo.json": "fd0d28f7076b7264a187266c03d27cf8142171c03f562dd636a5cd7a698711dd"
+      }
+    },
+    {
+      "stage": "identification",
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/1752518d6325/institutional-records-work/skills/institutional-records/scripts/identificacao.py ABC EXTDOC REL 1 v0.1 'Relatório de encerramento da oficina'",
+      "exit_code": 0,
+      "stdout": "ABC-EXTDOC-REL-001 v0.1 — Relatório de encerramento da oficina",
+      "script_sha256": "72b576774b04bda4c3324d769a25f38b78f55a20b0e322f7489fe0d8eede779f"
+    },
+    {
+      "stage": "draft_written_and_cataloged",
+      "id": "ABC-EXTDOC-REL-001",
+      "document": "/workspace/scratch/1752518d6325/portability-lab/corrected/docs/ABC-EXTDOC-REL-001_v0.1.md",
+      "catalog_revision": 2
+    },
+    {
+      "stage": "readback_verified",
+      "document_sha256": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+      "catalog_sha256": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a",
+      "records": 1,
+      "documents": 1,
+      "version": "v0.1",
+      "state": "minuta",
+      "vigente": null
+    },
+    {
+      "stage": "identification",
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/1752518d6325/institutional-records-work/skills/institutional-records/scripts/identificacao.py ABC EXTDOC REL 1 v0.1 'Relatório de encerramento da oficina'",
+      "exit_code": 0,
+      "stdout": "ABC-EXTDOC-REL-001 v0.1 — Relatório de encerramento da oficina",
+      "script_sha256": "72b576774b04bda4c3324d769a25f38b78f55a20b0e322f7489fe0d8eede779f"
+    },
+    {
+      "stage": "same_intent_reused",
+      "key": "lab-rel-1",
+      "id": "ABC-EXTDOC-REL-001",
+      "path": "docs/ABC-EXTDOC-REL-001_v0.1.md",
+      "catalog_revision": 2
+    },
+    {
+      "stage": "readback_verified",
+      "document_sha256": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+      "catalog_sha256": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a",
+      "records": 1,
+      "documents": 1,
+      "version": "v0.1",
+      "state": "minuta",
+      "vigente": null
+    },
+    {
+      "stage": "repeat_unchanged",
+      "first_sha256": {
+        "document": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+        "catalog": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a"
+      },
+      "second_sha256": {
+        "document": "e9db063328c8cbbab8692d89e4e3be875ef61d1d2e4b2918f858690849bb28cc",
+        "catalog": "88b5854f6fcde3cf89481e514f06e92a41dc1421df46eea8da5acb7a317eaa6a"
+      },
+      "duplicate": false
+    }
+  ],
+  "limitations": [
+    "Reserva simulada/preconfirmada fornecida como fixture; não implementada.",
+    "Execução serial controlada; concorrência real não testada.",
+    "Não demonstra instalação nativa, habilitação institucional ou operação de outro fornecedor."
+  ]
+}

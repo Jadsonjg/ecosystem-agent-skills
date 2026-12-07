@@ -28,7 +28,7 @@ for skill in catalog["skills"]:
     identity = skill.get("visual_identity")
     if identity:
         assets = spec.parent / "assets"
-        if ROOT / identity["existing_interface_icon"] != assets / "icon.svg" or not (assets / "icon.svg").is_file():
+        if "existing_interface_icon" in identity and (ROOT / identity["existing_interface_icon"] != assets / "icon.svg" or not (assets / "icon.svg").is_file()):
             raise SystemExit(f"Invalid existing interface icon: {name}")
         config = ROOT / identity["visual_guide_config"]
         if config != ROOT / "docs/guias-visuais/conteudo" / f"{name}.json" or not config.is_file():

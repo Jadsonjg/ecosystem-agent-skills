@@ -357,9 +357,11 @@ def finish(g, data, top):
 
 def render(data, path, include_pilot_icon=False):
     url = urlparse(data["github"])
-    if (url.scheme != "https" or url.netloc != "github.com"
-            or not url.path.startswith("/Jadsonjg/ecosystem-agent-skills/tree/main/skills/")
-            or len(url.path.strip("/").split("/")) != 6):
+    ref = data.get("source_ref", "main")
+    if (not isinstance(ref, str) or not ref or "/" in ref or ref in {".", ".."}
+            or url.scheme != "https" or url.netloc != "github.com"
+            or not url.path.startswith(f"/Jadsonjg/ecosystem-agent-skills/tree/{ref}/skills/")
+            or len(url.path.strip("/").split("/")) != 6 or url.query or url.fragment):
         raise ValueError("Use o link verificado da pasta da Skill no monorepo.")
     if len(data["cards"]) != 3 or not 1 <= len(data["quando_nao_usar"]) <= 3:
         raise ValueError("São obrigatórios três cards e de um a três exemplos de quando não usar.")

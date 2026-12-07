@@ -1,0 +1,62 @@
+{
+  "nome": "Registros Institucionais",
+  "versao": "0.1.0",
+  "cor_institucional": "#55351F",
+  "titulo": "Como formalizar um registro",
+  "descricao": "Candidata em avaliação. Dê identidade e continuidade aos documentos do projeto.",
+  "cards": [
+    "Orienta a identificação e a atualização de decisões, delegações e outros registros.",
+    "Evita números repetidos, versões confundidas e documentos sem origem confirmada.",
+    "Peça: “Formalize esta decisão” ou “Atualize este registro”."
+  ],
+  "adicional": {
+    "titulo": "Antes de emitir, confira",
+    "sequencial": true,
+    "itens": [
+      {
+        "titulo": "Projeto e emissor"
+      },
+      {
+        "titulo": "Tipo e versão"
+      },
+      {
+        "titulo": "Reserva exclusiva"
+      },
+      {
+        "titulo": "Documento e catálogo"
+      }
+    ]
+  },
+  "demonstracao": {
+    "titulo": "Quando a reserva está indisponível",
+    "cenario": "Simulação · Feira das Ideias (projeto fictício)",
+    "turnos": [
+      {
+        "pedido": "Formalize a decisão de abrir inscrições para a feira.",
+        "resposta": [
+          {
+            "texto": "Posso preparar uma minuta. Para emitir o registro, preciso confirmar o projeto, seu emissor e a reserva exclusiva do número."
+          },
+          {
+            "texto": "Sem a confirmação, o documento permanece como minuta v0.1, sem número definitivo presumido."
+          }
+        ]
+      }
+    ]
+  },
+  "orientacao": {
+    "titulo": "O que acontece depois?",
+    "paragrafos": [
+      "A identificação reúne projeto, emissor, tipo, número, versão e descrição. Os quatro primeiros elementos formam a identidade permanente do registro.",
+      "Com as confirmações e a autorização aplicável, o agente salva no destino permitido, atualiza o catálogo e confere ambos. Na atualização, preserva o identificador e o histórico.",
+      "Número identifica o registro, versão sua evolução e estado sua situação. Aprovação e vigência dependem da autoridade competente.",
+      "Fontes e reserva aguardam implantação. A emissão em produção depende delas."
+    ]
+  },
+  "quando_nao_usar": [
+    "Ao explicar um conceito ou responder uma dúvida sem necessidade de registro.",
+    "Ao traduzir um aviso ou fazer um rascunho informal que não será emitido."
+  ],
+  "github": "https://github.com/Jadsonjg/ecosystem-agent-skills/tree/candidate-institutional-records-0.1.0/skills/institutional-records",
+  "source_ref": "candidate-institutional-records-0.1.0"
+}
