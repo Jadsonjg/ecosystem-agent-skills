@@ -1,6 +1,7 @@
 # Registros Institucionais
 
-**Versão técnica candidata:** 0.1.0. **Estado:** em avaliação para integração.
+**Versão técnica:** 0.1.0. **Estado:** aprovada institucionalmente em 07/12/2026.
+A aprovação da Skill não habilita emissão definitiva em produção nem comprova instalação nativa.
 Aplicar as regras normativas vigentes às operações documentais autorizadas. Preservar autoridade, identidade permanente, histórico e rastreabilidade.
 
 ## Fontes e preparação

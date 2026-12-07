@@ -1,4 +1,4 @@
-# Fontes e integração da candidata
+# Fontes e integração
 
 A fonte de desenvolvimento é a [minuta Julian v0.6](https://drive.google.com/file/d/1OMgBJmvn-QGxQdN7HZJV5D8FTbHAC-Kf/view), consultada integralmente em 06/12/2026 (America/Fortaleza). Seu caráter não executável preserva as decisões já aprovadas e deixa atribuições futuras bloqueadas. Este pacote traduz as regras necessárias ao procedimento. As bibliotecas completas de códigos devem ser consultadas nas fontes normativas vigentes, evitando uma segunda lista autoritativa dentro da Skill.
 
@@ -19,4 +19,4 @@ A ampliação de Julian para custódia documental, inventário transversal, manu
 
 ## Integração recomendada
 
-Submeter esta candidata e as evidências à Coordenação Geral. Confirmar as fontes finais e o contrato de reserva antes de habilitar emissão em produção. Usar a candidata para elaboração controlada de minutas enquanto houver dependências pendentes. Publicação técnica e instalação nativa são decisões distintas. Registrar decisões posteriores na fonte competente e atualizar a candidata quando as interfaces efetivas forem conhecidas.
+A Skill 0.1.0 e sua identidade foram aprovadas institucionalmente pelo Operador em 07/12/2026, por encaminhamento da Coordenação Geral. Fontes finais, cadastro de vínculos e contrato de reserva continuam condições para habilitar emissão em produção. Usar a Skill para elaboração controlada de minutas enquanto houver dependências pendentes. Publicação técnica e instalação nativa são estados distintos; nenhuma instalação foi realizada nesta oficialização. Registrar decisões posteriores na fonte competente e atualizar as referências quando as interfaces efetivas forem conhecidas.

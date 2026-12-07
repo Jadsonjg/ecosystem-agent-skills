@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — Oficialização de Registros Institucionais 0.1.0
+
+- Aprovação expressa do Operador encaminhada pela Coordenação Geral para a Skill e sua identidade visual; catálogo e documentação publicados na main com ícone approved e instalação not_installed.
+- Integradas as correções pós-revisão de Julian e preservadas as dependências de implantação para emissão definitiva em produção.
+- Guia oficial com exemplo vetorial dos seis elementos da identificação, sem alteração da versão funcional 0.1.0 ou do padrão visual v1.2.0.
+- Histórico candidato e evidências anteriores preservados; registro da oficialização em tests/institutional-records/oficializacao-0.1.0.md.
+
 ## 2026-12-07 — Ajustes após revisão independente
 
 - Gerador e validador passam a conferir o vínculo exato entre identificador do guia e pasta de referência; testes negativos impedem links para outra Skill na mesma revisão.

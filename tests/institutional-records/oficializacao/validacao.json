@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "verapdf_version": "1.30.4",
+  "profile": "ua1",
+  "guides": [
+    {
+      "schema_version": 1,
+      "skill_id": "agentic-workflow-governance",
+      "pdf": "agentic-workflow-governance-guia.pdf",
+      "pdf_sha256": "4150e051fd25c52ae28d1a318e90e5f6d7a414972d748eeb8ddbabaa6118754a",
+      "config_sha256": "4acbfcdb4fc490712cd266a11efec0dd290319cfd5cf7f11234357cd58ee08f8",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "agentic-workflow-governance-guia.verapdf.xml",
+      "verapdf_report_sha256": "7b92b9e1f416007b3b0439a77668b9142244ad4facaf3ed7ef07f64c46df55cd",
+      "passed_rules": "106",
+      "failed_rules": "0",
+      "existing_guide_pixels_144dpi_unchanged": true
+    },
+    {
+      "schema_version": 1,
+      "skill_id": "delegation-context-skill",
+      "pdf": "delegation-context-skill-guia.pdf",
+      "pdf_sha256": "d93c920e532a3532c9388fea169cd42561f317cd917cf22760d8e22de03c0be0",
+      "config_sha256": "0d866615fc9f76a57d4c9ed8d5d976436e27edb5b90861fc2f45d88307c95e2b",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "delegation-context-skill-guia.verapdf.xml",
+      "verapdf_report_sha256": "2884ff13ccfc113811bac9eef1599bab8145c41671b00e07009bbb0a28068a76",
+      "passed_rules": "106",
+      "failed_rules": "0",
+      "existing_guide_pixels_144dpi_unchanged": true
+    },
+    {
+      "schema_version": 1,
+      "skill_id": "institutional-records",
+      "pdf": "institutional-records-guia.pdf",
+      "pdf_sha256": "dd1d3e79242ad88a48d25ba920dffd33a355213e35972c3163b42beeacdf1887",
+      "config_sha256": "2806d3221a04861116c16f47eac0b9e08b54cef748a097481c78844ac3ce8217",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "institutional-records-guia.verapdf.xml",
+      "verapdf_report_sha256": "1f2a310c6f0b724cf2564e66f39ada344b2887585461f464fb3989e8efdfb221",
+      "passed_rules": "106",
+      "failed_rules": "0"
+    },
+    {
+      "schema_version": 1,
+      "skill_id": "nivel-de-criticidade",
+      "pdf": "nivel-de-criticidade-guia.pdf",
+      "pdf_sha256": "34edeb32e33b3effbe6b98a43292003119388d529d9f937e5289a6f8ae2640b6",
+      "config_sha256": "db89965dc70c360a46de61463556d735945f35bce49bf4d436f25e7f4f66a9b7",
+      "internal_validation": "passed",
+      "verapdf_ua1": "passed",
+      "verapdf_report": "nivel-de-criticidade-guia.verapdf.xml",
+      "verapdf_report_sha256": "af073fb6e2b7be5c2b067368fb16159bd3a43cf6495f0f2f7a5bd732d367dfb6",
+      "passed_rules": "106",
+      "failed_rules": "0",
+      "existing_guide_pixels_144dpi_unchanged": true
+    }
+  ],
+  "previous_three_catalog_entries_unchanged": true,
+  "previous_three_packages_unchanged": true,
+  "native_installation": "not_installed",
+  "production_issuance": "not_enabled"
+}

@@ -283,6 +283,31 @@ def extra(g, data, top):
 def demo(g, data, top):
     y = g.text(data["titulo"], M, top+13, WIDTH, 19, 24, "Serif", tag="H2")
     y = g.text(data["cenario"], M, y+3, WIDTH, 9, 12, color=MUTED)+8
+    if "elementos" in data:
+        items = data["elementos"]
+        if not 2 <= len(items) <= 6 or not data.get("exemplo"):
+            raise ValueError("A estrutura requer exemplo e de dois a seis elementos.")
+        g.box(M, y, WIDTH, 43, MINT, 7)
+        g.text(data["exemplo"], M+13, y+13, WIDTH-26, 11, 15, "Bold", g.accent)
+        y += 54
+        gap = 10
+        width = (WIDTH-2*gap)/3
+        height = 99
+        with g.group("L"):
+            for index, item in enumerate(items):
+                row, col = divmod(index, 3)
+                x, top = M+col*(width+gap), y+row*(height+gap)
+                with g.group("LI"):
+                    g.box(x, top, width, height, "#FFFFFF", 7, LINE)
+                    g.box(x+10, top+10, 17, 17, g.accent, 8)
+                    g.text(str(index+1), x+15, top+13, 10, 8, 10, "Bold", "#FFFFFF", "Lbl")
+                    with g.group("LBody"):
+                        end = g.text(item["titulo"], x+34, top+12, width-44, 10, 13, "Bold", g.accent)
+                        end = g.text(item["valor"], x+10, max(end+8, top+35), width-20, 10.5, 14, "Bold", g.accent)
+                        end = g.text(item["texto"], x+10, end+5, width-20, 9, 12)
+                        if end > top+height-6:
+                            raise ValueError("Encurte a explicação do elemento.")
+        return y+((len(items)+2)//3)*(height+gap)-gap
     if "turnos" not in data:
         if not data["paragrafos"]:
             raise ValueError("A demonstração requer conteúdo.")

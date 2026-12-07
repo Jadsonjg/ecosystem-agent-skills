@@ -109,6 +109,11 @@ def validate(path, data):
         demos = [data["demonstracao_inicial"], data["demonstracao"]] if data.get("duas_paginas") else [data["demonstracao"]]
         for demo in demos:
             sections.append(demo["titulo"])
+            if "elementos" in demo:
+                sections.append(demo["exemplo"])
+                check("/L" in tags and tags.count("/LBody") >= len(demo["elementos"]), "Estrutura sem lista semântica equivalente.")
+                for item in demo["elementos"]:
+                    sections.extend((item["titulo"], item["valor"], item["texto"]))
             for _ in demo.get("turnos", []):
                 sections.extend(("Você", "Assistente"))
         if guide := data.get("orientacao"):

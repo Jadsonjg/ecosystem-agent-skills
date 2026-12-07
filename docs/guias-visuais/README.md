@@ -104,3 +104,7 @@ Cada JSON declara `skill_id`, correspondente ao nome canônico no catálogo. O g
 `python scripts/identidade.py prepare <identificador> --output <pasta>` registra `.validation.json` ao lado do PDF, com SHA-256 do PDF e da configuração, resultado interno e, quando disponível, hash do XML do veraPDF. A ausência do verificador fica explícita; não equivale a aprovação externa. Consuma a evidência apenas se seus hashes corresponderem aos arquivos atuais. Na publicação, recupere o PDF do destino e registre também seu SHA-256 e localização. Se o arquivo recuperado diferir do validado, revalide o binário recuperado antes de atribuir-lhe o resultado.
 
 Essa melhoria é uma correção de integridade e rastreabilidade do padrão v1.2.0; não altera sua identidade visual ou versões funcionais.
+
+## Demonstração de estrutura identificadora
+
+O componente `demonstracao.elementos` apresenta de dois a seis elementos em grade vetorial de até três colunas, após um `exemplo` completo. Cada item declara `titulo`, `valor` e `texto`. Use-o quando for necessário relacionar partes de um identificador à função de cada uma; não representa uma sequência de execução. A enumeração e os textos conservam o significado sem depender da posição ou da cor. A equivalência acessível é uma lista `L/LI/Lbl/LBody`, validada em ordem de leitura. As caixas são artefatos. O componente é usado no guia de Registros Institucionais; os demais guias mantêm suas demonstrações anteriores. Não altera a identidade ou versão visual v1.2.0.
